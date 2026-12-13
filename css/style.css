@@ -1,9 +1,9 @@
 body {
     font-family:Doppio One;
-    background-color: #FFD188;
+    background-color: #346653;
     color: #8BAFFE;
 
-
+/*#FFD188*/
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -25,7 +25,7 @@ header{
 #info, footer {
     color: #B9FFD8;
     text-align: center;
-    background-color:#346653;
+    background-color:#708090;
     border: 2px solid #DBD10D;
     padding:10px;
 }

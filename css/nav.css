@@ -1,0 +1,116 @@
+/* make scrolling smooth */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* 
+ get rid of padding & sizing on body so
+ header is at top
+*/
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* add some padding back to rest of page */
+
+main {
+    padding: 2vw;
+}
+
+/* navbar */
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #708090;
+    border: 2px solid #DBD10D;
+    padding: 1rem;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+
+}
+
+.logo img {
+    width: 4vw;
+    height: 4vw;
+    margin-right: 10px;
+}
+
+.logo h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+/* navigation list */
+
+.navbar-links li {
+    list-style: none;
+    display: block;
+    padding: 0.5em 0;
+}
+
+/*  
+ style all a tags in header 
+ and then on hover
+*/
+
+.navbar-links a {
+    text-decoration: none;
+    color: #B9FFD8;
+    font-size: 1.5rem;
+    padding: 0.5em 1em;
+    letter-spacing: 2px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.navbar-links a:focus{
+    filter: invert(1);
+}
+.navbar-links a:hover {
+    background-color: #DBD10D;
+    color: #708090;
+    border-radius: 5px;
+    outline: none;
+}
+
+
+
+
+
+/* 
+media query for non-mobile nav bar
+min-width set to width of nav elements 
+such that no text wraps 
+*/
+
+
+@media screen and (min-width: 60rem) {
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navbar-links {
+        display: flex;
+    }
+
+    .navbar-links li {
+        display: inline-block;
+        padding: 0 1em;
+    }
+}
