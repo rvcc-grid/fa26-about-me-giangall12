@@ -93,6 +93,54 @@ section#hobbies {
     border: 2px solid #8BAFFE;
 }
 
+.video {
+  margin: 2rem auto;          /* centers the figure horizontally */
+  width: 90%;
+  max-width: 800px;
+  text-align: center;
+}
+
+.video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;       /* height is now derived from width */
+  height: auto;               /* let aspect-ratio control height */
+  border: 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.video figcaption {
+  margin-top: 0.5rem;
+  font-size: 3rem;
+  font-style: "Doppio One";
+  color: #8BAFFE;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .video {
+    width: 95%;
+    margin: 1.5rem auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .video {
+    width: 100%;
+    margin: 1rem 0;
+  }
+  .video iframe {
+    border-radius: 0;         /* edge-to-edge looks cleaner on small screens */
+    box-shadow: none;
+  }
+  .video figcaption {
+    padding: 0 0.75rem;
+    font-size: 0.85rem;
+  }
+}
+
 /*1st Media query*/
 
 @media screen and (min-width: 60em) {
