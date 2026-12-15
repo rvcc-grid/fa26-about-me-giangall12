@@ -96,6 +96,16 @@ Choosing a color scheme that is bright, keeps attention.
 Applying colors, spacing, and layout with CSS.
 
 
+
+Nav Bar
+
+Desiging a navagation bar for users to travel to each section of the page
+
+Four total sections user is able to travel to
+
+Hamburger icon designed for mobile users to open up the nav bar or close it.
+
+
 This website that I have built shows a variety of colors that have been used to help give this page a brighter life and keep people's attention. An example I can provide is the background color for the page is very dark desaturated cyan - lime green but in hex terms it is #346653.
 
 
