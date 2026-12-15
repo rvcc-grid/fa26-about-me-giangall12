@@ -3,24 +3,31 @@ body {
     background-color: #346653;
     color: #8BAFFE;
 
+
 /*#FFD188*/
 }
+
 
 h1, h2, h3, h4, h5, h6 {
     font-family: "Josefin Sans";
     text-align:center ;
     font-size: 40pt;
 
+
 }
+
 
 h2 {
     margin: .3em;
 }
 
 
+
+
 header{
     text-align: center;
 }
+
 
 #info, footer {
     color: #B9FFD8;
@@ -30,13 +37,16 @@ header{
     padding:10px;
 }
 
+
 #bio {
     text-align: center;
 }
 
+
 #info img {
     width:400px;
 }
+
 
 #bio {
     text-align:center;
@@ -49,27 +59,34 @@ section#hobbies {
 }
 
 
+
+
 #hobbies ul li:nth-child(even) {
     color: black;
 }
+
 
 #gallery {
     border:2px solid black;
     margin-bottom:2rem;
 }
 
+
 #gallery img {
     max-width: 100%;
 }
+
 
 #gallery figure {
     text-align:center;
 }
 
+
 #lit {
     border: 2px solid black;
     margin-bottom:2rem;
 }
+
 
 #lit div {
     padding:2rem;
@@ -77,12 +94,16 @@ section#hobbies {
     margin: 0 auto;
 }
 
+
 #lit div p {
     padding: 0.3rem 0;
 }
 
 
+
+
 /*Dropcaps*/
+
 
 .special::first-letter {
     float: left;
@@ -93,12 +114,14 @@ section#hobbies {
     border: 2px solid #8BAFFE;
 }
 
+
 .video {
   margin: 2rem auto;          /* centers the figure horizontally */
   width: 90%;
   max-width: 800px;
   text-align: center;
 }
+
 
 .video iframe {
   display: block;
@@ -110,12 +133,14 @@ section#hobbies {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
+
 .video figcaption {
   margin-top: 0.5rem;
   font-size: 3rem;
   font-style: "Doppio One";
   color: #8BAFFE;
 }
+
 
 /* Tablet */
 @media (max-width: 768px) {
@@ -124,6 +149,7 @@ section#hobbies {
     margin: 1.5rem auto;
   }
 }
+
 
 /* Mobile */
 @media (max-width: 480px) {
@@ -141,13 +167,16 @@ section#hobbies {
   }
 }
 
+
 /*1st Media query*/
+
 
 @media screen and (min-width: 60em) {
     figure{
         display: grid;
         grid-template-columns: 2fr 1fr;
     }
+
 
     figcaption{
         display:flex;
@@ -157,9 +186,11 @@ section#hobbies {
         margin-left: 1rem;
     }
 
+
     figure img{
         width: 100%;
     }
+
 
     #lit div{
     max-width:100%;
@@ -167,25 +198,160 @@ section#hobbies {
 }
 }
 
+
 /*Larger screen size*/
 @media screen and (min-width: 100em) {
+
 
     #gallery{
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
     }
 
+
     hr {
         display:none;
     }
+
 
     #gallery h2{
         grid-column:1/-1;
     }
 
+
     figure{
         display: block;
     }
+}
+
+
+.byline {
+  font-style: italic;
+  opacity: 0.85;
+}
+
+
+article h4 {
+  margin-top: 1.75rem;
+}
+
+
+article code {
+  background: rgba(0, 0, 0, 0.25);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-size: 0.95em;
+}
+
+
+article pre {
+  background: rgba(0, 0, 0, 0.35);
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+
+article pre code {
+  background: none;
+  padding: 0;
+}
+
+
+/* ---------- Hover grid ---------- */
+.hover-demo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+
+.hover-demo figure {
+  margin: 0;
+  outline-offset: 3px;
+}
+
+
+.hover-demo .frame {
+  position: relative;
+  overflow: hidden;          /* keeps the zoomed image inside its box */
+  border-radius: 8px;
+}
+
+
+.hover-demo img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.hover-demo figcaption {
+  padding: 0.5rem 0.25rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+
+/* ---------- Effect 1: zoom ---------- */
+.effect-zoom img {
+  transition: transform 300ms ease;
+}
+.effect-zoom:hover img,
+.effect-zoom:focus-within img {
+  transform: scale(1.15);
+}
+
+
+/* ---------- Effect 2: grayscale to color ---------- */
+.effect-gray img {
+  filter: grayscale(100%);
+  transition: filter 300ms ease;
+}
+.effect-gray:hover img,
+.effect-gray:focus-within img {
+  filter: grayscale(0%);
+}
+
+
+/* ---------- Effect 3: blur to sharp ---------- */
+.effect-blur img {
+  filter: blur(3px) brightness(0.8);
+  transition: filter 300ms ease;
+}
+.effect-blur:hover img,
+.effect-blur:focus-within img {
+  filter: blur(0) brightness(1.1);
+}
+
+
+/* ---------- Effect 4: caption reveal ---------- */
+.effect-reveal .overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-weight: bold;
+  opacity: 0;
+  transition: opacity 300ms ease;
+}
+.effect-reveal:hover .overlay,
+.effect-reveal:focus-within .overlay {
+  opacity: 1;
+}
+
+
+/* ---------- people who prefer less motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .hover-demo img,
+  .hover-demo .overlay {
+    transition: none;
+  }
 }
 
 
